@@ -2,15 +2,23 @@
 
 156 short lessons you can study by talking. 76 on AI and prompting, 80 on robotics, and 14 labs where you build something.
 
-## How to start
+## How to start, in a normal chat
 
-1. In Claude, make a project and add this repository to it. Choose `CLAUDE.md`, `TEACHER.md`, `MODELS.md`, `index.md`, and the folders `ai`, `robotics`, `quiz`, `labs` and `now`. They are small, so they fit together. Add one file from `words/` when you want words.
-2. Copy the text from `PROJECT_INSTRUCTIONS.md` into the project’s instructions. Choose Haiku for lessons, Sonnet for labs and prompts, Opus for real projects.
-3. Start a chat in the project and send this as text first:
+Voice is in normal chats. Many projects don’t have it, so you don’t need a project.
 
-> Read TEACHER.md and your part of MODELS.md, and follow them. Teach me lesson A01.
+1. Start a new normal chat in Claude and choose Haiku.
+2. Attach one file: `packs/ai-course.md` or `packs/robotics-course.md`. Each one holds the teaching rules and every lesson.
+3. Send this as text first:
 
-4. When it answers, press the voice button and talk.
+> Follow the teaching rules in this file. Teach me lesson A01.
+
+4. When it answers, press the sound wave button next to the microphone and talk.
+
+Next day, open the same chat again. When it gets long, start a new one, attach the file and say the number of your next lesson.
+
+## If you use a project by text
+
+Add `CLAUDE.md`, `TEACHER.md`, `MODELS.md`, `index.md` and the folders `ai`, `robotics`, `quiz`, `labs` and `now`. Paste the text from `PROJECT_INSTRUCTIONS.md` into the project’s instructions.
 
 ## What you can say
 
@@ -22,6 +30,7 @@ Next. Again. Simpler. Test me. Give me a word. Fix my prompt. Stop.
 |---|---|
 | `ai/` | 76 lessons: what AI is, inside the model, prompting, choosing models, agents, pictures and video, building apps, safety |
 | `robotics/` | 80 lessons: electricity, motors, sensors, brains, control, arms, maps, ROS, robots that learn, humanoids, safety |
+| `packs/` | A whole course in one file, for voice in a normal chat |
 | `labs/` | 14 builds, from a blinking light to teaching a robot arm |
 | `words/` | The 34 words xQc read out loud, Lauren Tan’s 12 words and 6 ways of asking, the proven prompt words, 378 game words, and 1,008 words in 28 subjects |
 | `quiz/` | Questions and answers for each part |
@@ -30,7 +39,3 @@ Next. Again. Simpler. Test me. Give me a word. Fix my prompt. Stop.
 A good order: one lesson a day from `ai/`, one from `robotics/`, and three words. Do a lab each weekend.
 
 `SOURCES.md` says where the facts and words come from.
-
-## If voice can’t find the lesson
-
-Open the lesson here, copy it, paste it in the chat, and then press voice.
