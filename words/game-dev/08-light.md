@@ -1,0 +1,46 @@
+# Game words: Light
+
+Words from the game development lists that spread after xQc’s streams. Explanations written fresh in easy English.
+
+- Physically based rendering: materials act like real ones.
+- Linear colour space: do light maths before screen correction.
+- HDR rendering: keep very bright and very dark values.
+- Global illumination: light that bounces.
+- Multi bounce: light that bounces many times.
+- Path tracing: follow light as in real life, beautiful and slow.
+- Ray tracing: shoot lines to find reflections and shadows.
+- Ray query: ask one ray inside another effect.
+- BVH: a tree of boxes that finds hits quickly.
+- Radiance cache: save light results and reuse them.
+- Irradiance volume: a grid of saved light in the air.
+- Dynamic diffuse GI: that grid, updated live.
+- Surfels: small discs on surfaces that hold light.
+- Screen space GI: bounce using only what’s on screen.
+- ReSTIR: choose the best light samples and share them.
+- Importance sampling: look where the light is.
+- Next event estimation: aim at the lamps directly.
+- Russian roulette: stop weak rays early in a fair way.
+- Light probe: a point that saves the light around it.
+- Reflection probe: a saved round picture for reflections.
+- Image based lighting: light the scene with a photo.
+- Area light: a lamp with size, for soft shadows.
+- Photometric light: a lamp with real measurements.
+- Clustered lighting: many lamps, sorted by small boxes.
+- Emissive surface: it glows.
+- Caustics: light patterns from glass or water.
+- Lightmap: light saved into a picture.
+- Lumen style GI: Unreal’s live mix of methods.
+- Skylight occlusion: sky light doesn’t reach inside.
+- Spherical harmonics: a tiny way to save soft light.
+- Directional light: the sun.
+- Gobo: a shape in front of a lamp, like a window or leaves.
+- Practical light: a lamp you can see in the scene.
+- Motivated light: light that has a reason to be there.
+- Three point lighting: main, fill and back light.
+- Rim light: a bright edge from behind.
+- Bounce card: a soft light from the side.
+- Light portal: helps daylight come in through a window.
+- Light leaking: light where it shouldn’t be.
+- Physical light units: real numbers for lamps.
+- Kelvin temperature: how warm or cold the light is.
+- Time of day: the sun and colours move.

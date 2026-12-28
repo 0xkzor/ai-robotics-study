@@ -1,0 +1,41 @@
+# Game words: Materials
+
+Words from the game development lists that spread after xQc’s streams. Explanations written fresh in easy English.
+
+- BRDF: the rule for how a surface reflects light.
+- GGX: the common rule for shine.
+- Specular highlight: the bright spot.
+- Energy compensation: rough metal doesn’t get too dark.
+- Clear coat: a glossy layer, like car paint.
+- Sheen: the soft edge light on cloth.
+- Anisotropy: stretched shine, like brushed steel.
+- Subsurface scattering: light inside skin, wax and leaves.
+- Transmission: light goes through.
+- Thin film: rainbow colours, like soap.
+- Fresnel: more shine from the side.
+- Metalness: metal or not.
+- Albedo: colour with no light in it.
+- Roughness map: some places shiny, some dull.
+- Normal map: fake small bumps.
+- Detail normal map: fine bumps seen up close.
+- Height map: high and low as grey.
+- Parallax occlusion: fake depth that looks deep.
+- Displacement: real bumps.
+- Triplanar mapping: textures with no stretching on rocks.
+- Texture bombing: random stamps so it doesn’t repeat.
+- Stochastic texturing: hides repeating.
+- Decal: a sticker for cracks, dirt and signs.
+- Weathering mask: where dirt and wear go.
+- Wetness and puddles: darker and shinier.
+- Snow and dust: sits on top sides.
+- Texel density: the same sharpness everywhere.
+- Virtual texture: only the needed part is loaded.
+- Scanned material: made from real photos.
+- Material layering: paint over metal over rust.
+- Vertex colour blending: paint mixes by hand.
+- Height blending: sand fills the gaps between stones.
+- Texture atlas: many pictures in one.
+- Trim sheet: one strip used for many edges.
+- Tileable texture: repeats with no seam.
+- Curvature map: finds edges, for wear.
+- Procedural material: made by rules.
