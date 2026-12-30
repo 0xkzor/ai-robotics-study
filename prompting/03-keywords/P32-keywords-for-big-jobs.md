@@ -1,4 +1,4 @@
-# P28. Keywords for big jobs
+# P32. Keywords for big jobs
 
 Prompting course, part 3: The keywords, explained
 
@@ -34,4 +34,4 @@ People ask for the whole app in one message, and find the mistake at the end.
 
 ## Next
 
-P29. Keywords for how it sounds
+P33. Keywords for how it sounds

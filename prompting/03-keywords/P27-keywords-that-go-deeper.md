@@ -1,4 +1,4 @@
-# P23. Keywords that go deeper
+# P27. Keywords that go deeper
 
 Prompting course, part 3: The keywords, explained
 
@@ -35,4 +35,4 @@ People ask, explain in detail. That gives length and not depth.
 
 ## Next
 
-P24. Keywords that get honest answers
+P28. Keywords that get honest answers

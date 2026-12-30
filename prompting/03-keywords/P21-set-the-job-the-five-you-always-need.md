@@ -1,10 +1,10 @@
-# P21. Keywords that set the job
+# P21. Set the job: the five you always need
 
 Prompting course, part 3: The keywords, explained
 
 ## The idea
 
-Five words set up almost any job. Goal: what you want at the end. Audience: who it’s for. Context: what only you know. Constraints: the limits. Success criteria: how we know it’s good. Say the word, then the fact.
+Five words set up almost any job. Goal: what you want at the end. Audience: who it’s for. Context: what only you know. Constraints: the limits. Success criteria: how we know it’s good. Say the word, then the fact. The next four lessons go deeper into each side.
 
 ## Picture it
 
@@ -12,11 +12,11 @@ The first five things on a form at the hospital. Without them nobody can help yo
 
 ## Good to know
 
-- Goal: they should book a free trial.
-- Audience: gym owners over forty.
-- Context: I showed them long slides before and it failed.
+- Goal: ten gym owners start a free trial.
+- Audience: a gym owner, fifty, who uses only WhatsApp.
+- Context: I showed long slides before and it failed.
 - Constraints: ten minutes, Malayalam and English.
-- Success criteria: three of ten say yes.
+- Success criteria: an owner can repeat it in one sentence.
 
 ## A real example
 
@@ -35,4 +35,4 @@ People use the words and stay vague. Goal: make it good, is not a goal.
 
 ## Next
 
-P22. Keywords that shape the answer
+P22. Set the job: the result

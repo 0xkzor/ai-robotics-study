@@ -1,4 +1,4 @@
-# P26. Keywords that protect your work
+# P30. Keywords that protect your work
 
 Prompting course, part 3: The keywords, explained
 
@@ -34,4 +34,4 @@ People ask for one small change and get a whole new thing. The word only was mis
 
 ## Next
 
-P27. Keywords that check the result
+P31. Keywords that check the result

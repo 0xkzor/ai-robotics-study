@@ -1,4 +1,4 @@
-# P29. Keywords for how it sounds
+# P33. Keywords for how it sounds
 
 Prompting course, part 3: The keywords, explained
 
@@ -34,4 +34,4 @@ People say, make it human. Show it a human text instead.
 
 ## Next
 
-P30. Keywords for a presentation
+P34. Keywords for a presentation

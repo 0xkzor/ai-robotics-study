@@ -1,4 +1,4 @@
-# P38. Your own prompt book
+# P42. Your own prompt book
 
 Prompting course, part 4: Put it together
 

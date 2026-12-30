@@ -2,7 +2,7 @@
 
 Find the lesson number or the topic here, then open that file. Read only that file.
 
-## Prompting course, 38 lessons. Start here
+## Prompting course, 42 lessons. Start here
 
 ### Part 1. How AI answers your message
 
@@ -32,27 +32,31 @@ Find the lesson number or the topic here, then open that file. Read only that fi
 
 ### Part 3. The keywords, explained
 
-- P21. Keywords that set the job → `prompting/03-keywords/P21-keywords-that-set-the-job.md`
-- P22. Keywords that shape the answer → `prompting/03-keywords/P22-keywords-that-shape-the-answer.md`
-- P23. Keywords that go deeper → `prompting/03-keywords/P23-keywords-that-go-deeper.md`
-- P24. Keywords that get honest answers → `prompting/03-keywords/P24-keywords-that-get-honest-answers.md`
-- P25. Keywords that give ideas → `prompting/03-keywords/P25-keywords-that-give-ideas.md`
-- P26. Keywords that protect your work → `prompting/03-keywords/P26-keywords-that-protect-your-work.md`
-- P27. Keywords that check the result → `prompting/03-keywords/P27-keywords-that-check-the-result.md`
-- P28. Keywords for big jobs → `prompting/03-keywords/P28-keywords-for-big-jobs.md`
-- P29. Keywords for how it sounds → `prompting/03-keywords/P29-keywords-for-how-it-sounds.md`
-- P30. Keywords for a presentation → `prompting/03-keywords/P30-keywords-for-a-presentation.md`
-- P31. Keywords for building apps with AI → `prompting/03-keywords/P31-keywords-for-building-apps-with-ai.md`
-- P32. Keywords for pictures and video → `prompting/03-keywords/P32-keywords-for-pictures-and-video.md`
-- P33. Keywords for learning with AI → `prompting/03-keywords/P33-keywords-for-learning-with-ai.md`
-- P34. Words that do nothing → `prompting/03-keywords/P34-words-that-do-nothing.md`
+- P21. Set the job: the five you always need → `prompting/03-keywords/P21-set-the-job-the-five-you-always-need.md`
+- P22. Set the job: the result → `prompting/03-keywords/P22-set-the-job-the-result.md`
+- P23. Set the job: the people → `prompting/03-keywords/P23-set-the-job-the-people.md`
+- P24. Set the job: the facts → `prompting/03-keywords/P24-set-the-job-the-facts.md`
+- P25. Set the job: the limits and the freedom → `prompting/03-keywords/P25-set-the-job-the-limits-and-the-freedom.md`
+- P26. Keywords that shape the answer → `prompting/03-keywords/P26-keywords-that-shape-the-answer.md`
+- P27. Keywords that go deeper → `prompting/03-keywords/P27-keywords-that-go-deeper.md`
+- P28. Keywords that get honest answers → `prompting/03-keywords/P28-keywords-that-get-honest-answers.md`
+- P29. Keywords that give ideas → `prompting/03-keywords/P29-keywords-that-give-ideas.md`
+- P30. Keywords that protect your work → `prompting/03-keywords/P30-keywords-that-protect-your-work.md`
+- P31. Keywords that check the result → `prompting/03-keywords/P31-keywords-that-check-the-result.md`
+- P32. Keywords for big jobs → `prompting/03-keywords/P32-keywords-for-big-jobs.md`
+- P33. Keywords for how it sounds → `prompting/03-keywords/P33-keywords-for-how-it-sounds.md`
+- P34. Keywords for a presentation → `prompting/03-keywords/P34-keywords-for-a-presentation.md`
+- P35. Keywords for building apps with AI → `prompting/03-keywords/P35-keywords-for-building-apps-with-ai.md`
+- P36. Keywords for pictures and video → `prompting/03-keywords/P36-keywords-for-pictures-and-video.md`
+- P37. Keywords for learning with AI → `prompting/03-keywords/P37-keywords-for-learning-with-ai.md`
+- P38. Words that do nothing → `prompting/03-keywords/P38-words-that-do-nothing.md`
 
 ### Part 4. Put it together
 
-- P35. The whole method in five steps → `prompting/04-together/P35-the-whole-method-in-five-steps.md`
-- P36. Fix these lazy messages → `prompting/04-together/P36-fix-these-lazy-messages.md`
-- P37. Practise the interview → `prompting/04-together/P37-practise-the-interview.md`
-- P38. Your own prompt book → `prompting/04-together/P38-your-own-prompt-book.md`
+- P39. The whole method in five steps → `prompting/04-together/P39-the-whole-method-in-five-steps.md`
+- P40. Fix these lazy messages → `prompting/04-together/P40-fix-these-lazy-messages.md`
+- P41. Practise the interview → `prompting/04-together/P41-practise-the-interview.md`
+- P42. Your own prompt book → `prompting/04-together/P42-your-own-prompt-book.md`
 
 - Questions to ask before making something → `prompting/question-bank.md`
 
@@ -298,6 +302,7 @@ Find the lesson number or the topic here, then open that file. Read only that fi
 
 ## Words
 
+- The everyday words, 102, start here → `words/00-everyday.md`
 - The words xQc read out loud, 34 → `words/01-xqc-read-aloud.md`
 - Lauren Tan’s 12 words → `words/02-lauren-12-words.md`
 - Six ways Lauren Tan asks → `words/03-lauren-prompts.md`

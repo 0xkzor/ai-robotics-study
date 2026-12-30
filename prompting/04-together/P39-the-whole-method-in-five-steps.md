@@ -1,4 +1,4 @@
-# P35. The whole method in five steps
+# P39. The whole method in five steps
 
 Prompting course, part 4: Put it together
 
@@ -34,4 +34,4 @@ People go straight from step one to step five, twenty times.
 
 ## Next
 
-P36. Fix these lazy messages
+P40. Fix these lazy messages

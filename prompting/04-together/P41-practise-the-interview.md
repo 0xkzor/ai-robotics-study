@@ -1,4 +1,4 @@
-# P37. Practise the interview
+# P41. Practise the interview
 
 Prompting course, part 4: Put it together
 
@@ -34,4 +34,4 @@ People practise with invented jobs. Use a real one.
 
 ## Next
 
-P38. Your own prompt book
+P42. Your own prompt book

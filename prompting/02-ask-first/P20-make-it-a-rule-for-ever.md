@@ -34,4 +34,4 @@ People write a rule that’s too strong, and it asks questions about the weather
 
 ## Next
 
-P21. Keywords that set the job
+P21. Set the job: the five you always need

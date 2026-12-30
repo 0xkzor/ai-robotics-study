@@ -730,13 +730,13 @@ People write a rule that’s too strong, and it asks questions about the weather
 2. Ask: Why have a password like, just do it?
    Answer: To skip the questions when you’re in a hurry.
 
-## P21. Keywords that set the job
+## P21. Set the job: the five you always need
 
 Prompting course, part 3: The keywords, explained
 
 ### The idea
 
-Five words set up almost any job. Goal: what you want at the end. Audience: who it’s for. Context: what only you know. Constraints: the limits. Success criteria: how we know it’s good. Say the word, then the fact.
+Five words set up almost any job. Goal: what you want at the end. Audience: who it’s for. Context: what only you know. Constraints: the limits. Success criteria: how we know it’s good. Say the word, then the fact. The next four lessons go deeper into each side.
 
 ### Picture it
 
@@ -744,11 +744,11 @@ The first five things on a form at the hospital. Without them nobody can help yo
 
 ### Good to know
 
-- Goal: they should book a free trial.
-- Audience: gym owners over forty.
-- Context: I showed them long slides before and it failed.
+- Goal: ten gym owners start a free trial.
+- Audience: a gym owner, fifty, who uses only WhatsApp.
+- Context: I showed long slides before and it failed.
 - Constraints: ten minutes, Malayalam and English.
-- Success criteria: three of ten say yes.
+- Success criteria: an owner can repeat it in one sentence.
 
 ### A real example
 
@@ -765,7 +765,147 @@ People use the words and stay vague. Goal: make it good, is not a goal.
 2. Ask: What do success criteria tell the AI?
    Answer: How we’ll know it’s good.
 
-## P22. Keywords that shape the answer
+## P22. Set the job: the result
+
+Prompting course, part 3: The keywords, explained
+
+### The idea
+
+Goal alone is often too loose. Reason: why you want it. Deliverable: the exact thing in your hand. Use case: where and when it’s used. Desired action: what people do after. Angle: the side you tell it from. Stopping rule: when to stop.
+
+### Picture it
+
+Ordering a door. Not only a door. This size, for the shop front, by Friday.
+
+### Good to know
+
+- Deliverable: eight slides and what I say on each.
+- Use case: on my phone, across a table.
+- Desired action: they give me one member list to try.
+- Angle: lost money, not software.
+- Stopping rule: stop at three solid sources.
+
+### A real example
+
+Same topic, new angle. AI for gyms, or, you lose forty fees a year and you’re too shy to ask. Which one would you listen to?
+
+### What people get wrong
+
+People say the topic and think it’s the goal. AI in gyms is a topic. Ten owners start a trial is a goal.
+
+### Check questions
+
+1. Ask: What is a deliverable?
+   Answer: The exact thing you get in your hand.
+2. Ask: What does the angle change?
+   Answer: The side the story is told from.
+
+## P23. Set the job: the people
+
+Prompting course, part 3: The keywords, explained
+
+### The idea
+
+Audience says who. These say what’s inside their head. Prior knowledge: what they know already. Pain point: what hurts. Decision maker: who says yes. Job to be done: the real reason they’d use it. Insight: a true thing that others miss.
+
+### Picture it
+
+Buying a gift. Knowing the age helps a little. Knowing that she hates loud things helps a lot.
+
+### Good to know
+
+- Prior knowledge: they know fees, nothing about AI.
+- Pain point: asking members for money feels bad.
+- Decision maker: the brother who handles the money.
+- Job to be done: get paid without asking face to face.
+- Insight: they don’t forget who is late, they feel shy.
+
+### A real example
+
+Think of one real customer. Say his pain point and the job to be done.
+
+### What people get wrong
+
+People write, for everyone. For everyone means the AI writes for nobody.
+
+### Check questions
+
+1. Ask: What does prior knowledge stop the AI from doing?
+   Answer: Explaining what they already know, or skipping what they don’t.
+2. Ask: What is a job to be done?
+   Answer: The real reason someone would use the thing.
+
+## P24. Set the job: the facts
+
+Prompting course, part 3: The keywords, explained
+
+### The idea
+
+Context is big, so break it up. Problem statement: what’s wrong and for whom. Current state: how it’s done today. Already tried: what failed. Source material: the facts it must use. Reference: one thing with the feeling you want. Open questions: what you don’t know yet.
+
+### Picture it
+
+Telling a doctor. What hurts, since when, and which tablets you took already.
+
+### Good to know
+
+- Problem statement: small gyms find out about unpaid fees too late.
+- Current state: a notebook and memory.
+- Already tried: long slides, people looked at their phones.
+- Source material: use only the numbers in this file.
+- Open questions: the price, don’t guess it, ask me.
+
+### A real example
+
+Take something that isn’t working for you. Say the current state, and what you already tried.
+
+### What people get wrong
+
+People give the AI a reference and don’t say what to take from it. Say, take its calm speed, not its words.
+
+### Check questions
+
+1. Ask: Why say what you already tried?
+   Answer: So it doesn’t give you the same thing again.
+2. Ask: What do you do with open questions?
+   Answer: Say them out loud, and tell the AI to ask and not guess.
+
+## P25. Set the job: the limits and the freedom
+
+Prompting course, part 3: The keywords, explained
+
+### The idea
+
+Must haves: what has to be in it. Non goals: what this job isn’t. Priority: which one wins when two things fight. Deal breaker: what makes it useless. Appetite: how much work it’s worth. Rabbit holes: where it could get lost. Then the freedom: allowed actions, ask before, and, your call.
+
+### Picture it
+
+Sending a boy to the shop. Buy this, not that, spend at most this much, and call me if it’s closed.
+
+### Good to know
+
+- Non goals: teaching AI, or showing every feature.
+- Priority: clear first, short second, pretty last.
+- Appetite: worth one evening, not one week.
+- Allowed actions: write the message, don’t send it.
+- Your call: choose the order, and tell me why.
+
+### A real example
+
+Give one non goal, one priority and one, your call, for the next thing you’ll make.
+
+### What people get wrong
+
+People give ten limits and no priority. When two of them fight, the AI has to guess.
+
+### Check questions
+
+1. Ask: What does priority do?
+   Answer: It says which one wins when two things fight.
+2. Ask: What does, your call, mean?
+   Answer: The AI chooses and tells you what it chose.
+
+## P26. Keywords that shape the answer
 
 Prompting course, part 3: The keywords, explained
 
@@ -800,7 +940,7 @@ People get a long essay when they needed a table, because they didn’t ask for 
 2. Ask: Which word gives only the skeleton?
    Answer: Outline.
 
-## P23. Keywords that go deeper
+## P27. Keywords that go deeper
 
 Prompting course, part 3: The keywords, explained
 
@@ -835,7 +975,7 @@ People ask, explain in detail. That gives length and not depth.
 2. Ask: What does trade offs ask for?
    Answer: What you win and what you lose.
 
-## P24. Keywords that get honest answers
+## P28. Keywords that get honest answers
 
 Prompting course, part 3: The keywords, explained
 
@@ -870,7 +1010,7 @@ People ask, is it good? AI says yes.
 2. Ask: Why ask for the three weakest points?
    Answer: So it can’t just say everything is fine.
 
-## P25. Keywords that give ideas
+## P29. Keywords that give ideas
 
 Prompting course, part 3: The keywords, explained
 
@@ -905,7 +1045,7 @@ People ask for one idea and take it. The first idea is the average one.
 2. Ask: What comes after brainstorm?
    Answer: Shortlist, by criteria.
 
-## P26. Keywords that protect your work
+## P30. Keywords that protect your work
 
 Prompting course, part 3: The keywords, explained
 
@@ -939,7 +1079,7 @@ People ask for one small change and get a whole new thing. The word only was mis
 2. Ask: Which small word stops extra changes?
    Answer: Only.
 
-## P27. Keywords that check the result
+## P31. Keywords that check the result
 
 Prompting course, part 3: The keywords, explained
 
@@ -973,7 +1113,7 @@ People ask, are you sure? That isn’t a check. It’s a feeling.
 2. Ask: What’s better than, are you sure?
    Answer: List your assumptions, verify, and say what you didn’t check.
 
-## P28. Keywords for big jobs
+## P32. Keywords for big jobs
 
 Prompting course, part 3: The keywords, explained
 
@@ -1007,7 +1147,7 @@ People ask for the whole app in one message, and find the mistake at the end.
 2. Ask: What is a handoff for?
    Answer: So a new chat can continue the work.
 
-## P29. Keywords for how it sounds
+## P33. Keywords for how it sounds
 
 Prompting course, part 3: The keywords, explained
 
@@ -1041,7 +1181,7 @@ People say, make it human. Show it a human text instead.
 2. Ask: What is plain language?
    Answer: Easy, everyday words.
 
-## P30. Keywords for a presentation
+## P34. Keywords for a presentation
 
 Prompting course, part 3: The keywords, explained
 
@@ -1076,7 +1216,7 @@ People put a title like, Introduction. A better title is, small gyms lose forty 
 2. Ask: What should the last slide have?
    Answer: One clear call to action.
 
-## P31. Keywords for building apps with AI
+## P35. Keywords for building apps with AI
 
 Prompting course, part 3: The keywords, explained
 
@@ -1110,7 +1250,7 @@ People say, there’s a bug, fix it. The AI covers it up, and it comes back.
 2. Ask: What do you ask for before a fix?
    Answer: The root cause.
 
-## P32. Keywords for pictures and video
+## P36. Keywords for pictures and video
 
 Prompting course, part 3: The keywords, explained
 
@@ -1145,7 +1285,7 @@ People write beautiful, four K, masterpiece. Light and lens words do the real wo
 2. Ask: How many camera moves in one clip?
    Answer: One.
 
-## P33. Keywords for learning with AI
+## P37. Keywords for learning with AI
 
 Prompting course, part 3: The keywords, explained
 
@@ -1180,7 +1320,7 @@ People read a good answer and feel they learned it.
 2. Ask: How do you test if you understand?
    Answer: You explain it and let the AI find the mistakes.
 
-## P34. Words that do nothing
+## P38. Words that do nothing
 
 Prompting course, part 3: The keywords, explained
 
@@ -1215,7 +1355,7 @@ People collect magic phrases from videos. There aren’t any that always work.
 2. Ask: Do threats and tips help?
    Answer: Not in a way you can trust.
 
-## P35. The whole method in five steps
+## P39. The whole method in five steps
 
 Prompting course, part 4: Put it together
 
@@ -1249,7 +1389,7 @@ People go straight from step one to step five, twenty times.
 2. Ask: What do you save when it came out great?
    Answer: The brief, as a template.
 
-## P36. Fix these lazy messages
+## P40. Fix these lazy messages
 
 Prompting course, part 4: Put it together
 
@@ -1285,7 +1425,7 @@ People make the message longer. Try to add only one fact, but the right one.
 2. Ask: What’s missing in, is this a good idea?
    Answer: Neutral words, how to judge it, and the case against it.
 
-## P37. Practise the interview
+## P41. Practise the interview
 
 Prompting course, part 4: Put it together
 
@@ -1319,7 +1459,7 @@ People practise with invented jobs. Use a real one.
 2. Ask: What will you do with the brief?
    Answer: Use it in a new chat to build it in one go.
 
-## P38. Your own prompt book
+## P42. Your own prompt book
 
 Prompting course, part 4: Put it together
 

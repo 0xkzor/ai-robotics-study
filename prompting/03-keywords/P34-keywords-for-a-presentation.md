@@ -1,4 +1,4 @@
-# P30. Keywords for a presentation
+# P34. Keywords for a presentation
 
 Prompting course, part 3: The keywords, explained
 
@@ -35,4 +35,4 @@ People put a title like, Introduction. A better title is, small gyms lose forty 
 
 ## Next
 
-P31. Keywords for building apps with AI
+P35. Keywords for building apps with AI

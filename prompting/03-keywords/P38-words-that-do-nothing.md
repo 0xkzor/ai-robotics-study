@@ -1,4 +1,4 @@
-# P34. Words that do nothing
+# P38. Words that do nothing
 
 Prompting course, part 3: The keywords, explained
 
@@ -35,4 +35,4 @@ People collect magic phrases from videos. There aren’t any that always work.
 
 ## Next
 
-P35. The whole method in five steps
+P39. The whole method in five steps

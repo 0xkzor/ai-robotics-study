@@ -1,6 +1,6 @@
 # AI and robotics, by voice
 
-194 short lessons you can study by talking. 38 on prompting, 76 on AI, 80 on robotics, and 14 labs where you build something.
+198 short lessons you can study by talking. 42 on prompting, 76 on AI, 80 on robotics, and 14 labs where you build something.
 
 ## How to start, in a normal chat
 
@@ -28,7 +28,7 @@ Next. Again. Simpler. Test me. Give me a word. Fix my prompt. Stop.
 
 | Folder | What it has |
 |---|---|
-| `prompting/` | 38 lessons. Start here: how AI answers, the ask me first method, every keyword explained, practice. Also the question bank |
+| `prompting/` | 42 lessons. Start here: how AI answers, the ask me first method, every keyword explained, practice. Also the question bank |
 | `ai/` | 76 lessons: what AI is, inside the model, prompting, choosing models, agents, pictures and video, building apps, safety |
 | `robotics/` | 80 lessons: electricity, motors, sensors, brains, control, arms, maps, ROS, robots that learn, humanoids, safety |
 | `packs/` | A whole course in one file, for voice in a normal chat |

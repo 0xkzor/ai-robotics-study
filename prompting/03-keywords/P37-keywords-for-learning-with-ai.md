@@ -1,4 +1,4 @@
-# P33. Keywords for learning with AI
+# P37. Keywords for learning with AI
 
 Prompting course, part 3: The keywords, explained
 
@@ -35,4 +35,4 @@ People read a good answer and feel they learned it.
 
 ## Next
 
-P34. Words that do nothing
+P38. Words that do nothing

@@ -1,4 +1,4 @@
-# P24. Keywords that get honest answers
+# P28. Keywords that get honest answers
 
 Prompting course, part 3: The keywords, explained
 
@@ -35,4 +35,4 @@ People ask, is it good? AI says yes.
 
 ## Next
 
-P25. Keywords that give ideas
+P29. Keywords that give ideas

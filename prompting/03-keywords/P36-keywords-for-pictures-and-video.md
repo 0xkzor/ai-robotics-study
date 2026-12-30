@@ -1,4 +1,4 @@
-# P32. Keywords for pictures and video
+# P36. Keywords for pictures and video
 
 Prompting course, part 3: The keywords, explained
 
@@ -35,4 +35,4 @@ People write beautiful, four K, masterpiece. Light and lens words do the real wo
 
 ## Next
 
-P33. Keywords for learning with AI
+P37. Keywords for learning with AI

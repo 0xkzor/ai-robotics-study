@@ -1,4 +1,4 @@
-# P22. Keywords that shape the answer
+# P26. Keywords that shape the answer
 
 Prompting course, part 3: The keywords, explained
 
@@ -35,4 +35,4 @@ People get a long essay when they needed a table, because they didn’t ask for 
 
 ## Next
 
-P23. Keywords that go deeper
+P27. Keywords that go deeper

@@ -1,4 +1,4 @@
-# P25. Keywords that give ideas
+# P29. Keywords that give ideas
 
 Prompting course, part 3: The keywords, explained
 
@@ -35,4 +35,4 @@ People ask for one idea and take it. The first idea is the average one.
 
 ## Next
 
-P26. Keywords that protect your work
+P30. Keywords that protect your work

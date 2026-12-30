@@ -1,4 +1,4 @@
-# P36. Fix these lazy messages
+# P40. Fix these lazy messages
 
 Prompting course, part 4: Put it together
 
@@ -36,4 +36,4 @@ People make the message longer. Try to add only one fact, but the right one.
 
 ## Next
 
-P37. Practise the interview
+P41. Practise the interview

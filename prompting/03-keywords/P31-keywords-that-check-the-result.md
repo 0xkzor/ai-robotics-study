@@ -1,4 +1,4 @@
-# P27. Keywords that check the result
+# P31. Keywords that check the result
 
 Prompting course, part 3: The keywords, explained
 
@@ -34,4 +34,4 @@ People ask, are you sure? That isn’t a check. It’s a feeling.
 
 ## Next
 
-P28. Keywords for big jobs
+P32. Keywords for big jobs

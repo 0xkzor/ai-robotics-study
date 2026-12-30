@@ -1,4 +1,4 @@
-# P31. Keywords for building apps with AI
+# P35. Keywords for building apps with AI
 
 Prompting course, part 3: The keywords, explained
 
@@ -34,4 +34,4 @@ People say, there’s a bug, fix it. The AI covers it up, and it comes back.
 
 ## Next
 
-P32. Keywords for pictures and video
+P36. Keywords for pictures and video

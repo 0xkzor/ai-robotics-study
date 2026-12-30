@@ -22,6 +22,14 @@ The lessons are written from general, long known knowledge in easy words. They w
 - Models tend to answer too early and don’t ask: https://arxiv.org/abs/2512.21120
 - Letting Claude interview you, and clear feedback: https://code.claude.com/docs/en/best-practices
 
+## The words that set the job
+
+- Goal, success criteria, allowed actions and stopping rules: https://developers.openai.com/api/docs/guides/gpt-5.5
+- Objective, context, constraints and format: https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/prompts/prompt-design-strategies
+- Audience, insight, deliverables, must haves and desired action come from the creative brief: https://en.wikipedia.org/wiki/Creative_brief
+- Problem, appetite, rabbit holes and no-gos come from Shape Up: https://basecamp.com/shapeup/1.5-chapter-06
+- The brief words are used by professionals to brief people. No test was found that measured each word on AI.
+
 ## Right now
 
 - Models: https://www.christos.studio/en/ai-models-list/ and https://geotoolbox.ai/blog/best-ai-model
