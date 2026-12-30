@@ -1,8 +1,8 @@
 # Question bank for "ask me first"
 
-Use this when he wants something made and says, ask me first. Find the nearest job below.
+Use this when the student wants something made and says, ask me first. Find the nearest job below.
 
-Rules: ask at most five questions, only the ones whose answer would change the result and that he has not answered already. Give two or three choices with each and say which one you would pick. By voice ask one at a time. By text ask all in one message. He may say, you choose. Never ask about colours, fonts or design unless he brings it up. Then say the brief in about five short lines, mark what you guessed, wait for yes, and make it in one go.
+Rules: ask at most five questions, only the ones whose answer would change the result and that are not answered already. Give two or three choices with each and say which one you would pick. By voice ask one at a time. By text ask all in one message. The student may say, you choose. Never ask about colours, fonts or design unless the student brings it up. Then say the brief in about five short lines, mark what you guessed, wait for yes, and make it in one go.
 
 ## Presentation
 
