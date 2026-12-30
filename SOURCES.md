@@ -16,6 +16,12 @@ The lessons are written from general, long known knowledge in easy words. They w
 - All reports of the Wharton lab: https://gail.wharton.upenn.edu/research-and-insights/
 - Official Claude guide: https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices
 
+## How AI answers, and the ask me first method
+
+- Results drop by 39 percent on average when details come bit by bit: https://arxiv.org/abs/2505.06120
+- Models tend to answer too early and don’t ask: https://arxiv.org/abs/2512.21120
+- Letting Claude interview you, and clear feedback: https://code.claude.com/docs/en/best-practices
+
 ## Right now
 
 - Models: https://www.christos.studio/en/ai-models-list/ and https://geotoolbox.ai/blog/best-ai-model

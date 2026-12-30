@@ -4,7 +4,7 @@ AI course, part 3: Prompting that works
 
 ## The idea
 
-Show the AI one to three good examples and it copies the pattern. This is called few shot prompting. No examples is zero shot. Examples are one of the best supported ways to control format and style.
+Show the AI a few good examples and it copies the pattern. This is called few shot prompting. No examples is zero shot. Examples are one of the best supported ways to control format and style.
 
 ## Picture it
 
@@ -12,7 +12,7 @@ You can describe a dance for an hour, or show it once.
 
 ## Good to know
 
-- One to three examples are often enough.
+- Claude’s own guide suggests three to five.
 - Make them different, or it copies the wrong detail.
 - Show an awkward case too.
 - Say that these are examples, so it doesn’t use their facts.

@@ -1,16 +1,16 @@
 # AI and robotics, by voice
 
-156 short lessons you can study by talking. 76 on AI and prompting, 80 on robotics, and 14 labs where you build something.
+194 short lessons you can study by talking. 38 on prompting, 76 on AI, 80 on robotics, and 14 labs where you build something.
 
 ## How to start, in a normal chat
 
 Voice is in normal chats. Many projects don’t have it, so you don’t need a project.
 
 1. Start a new normal chat in Claude and choose Haiku.
-2. Attach one file: `packs/ai-course.md` or `packs/robotics-course.md`. Each one holds the teaching rules and every lesson.
+2. Attach one file: `packs/prompting-course.md`, `packs/ai-course.md` or `packs/robotics-course.md`. Each one holds the teaching rules and every lesson.
 3. Send this as text first:
 
-> Follow the teaching rules in this file. Teach me lesson A01.
+> Follow the teaching rules in this file. Teach me lesson P01.
 
 4. When it answers, press the sound wave button next to the microphone and talk.
 
@@ -18,7 +18,7 @@ Next day, open the same chat again. When it gets long, start a new one, attach t
 
 ## If you use a project by text
 
-Add `CLAUDE.md`, `TEACHER.md`, `MODELS.md`, `index.md` and the folders `ai`, `robotics`, `quiz`, `labs` and `now`. Paste the text from `PROJECT_INSTRUCTIONS.md` into the project’s instructions.
+Add `CLAUDE.md`, `TEACHER.md`, `MODELS.md`, `index.md` and the folders `prompting`, `ai`, `robotics`, `quiz`, `labs` and `now`. Paste the text from `PROJECT_INSTRUCTIONS.md` into the project’s instructions.
 
 ## What you can say
 
@@ -28,6 +28,7 @@ Next. Again. Simpler. Test me. Give me a word. Fix my prompt. Stop.
 
 | Folder | What it has |
 |---|---|
+| `prompting/` | 38 lessons. Start here: how AI answers, the ask me first method, every keyword explained, practice. Also the question bank |
 | `ai/` | 76 lessons: what AI is, inside the model, prompting, choosing models, agents, pictures and video, building apps, safety |
 | `robotics/` | 80 lessons: electricity, motors, sensors, brains, control, arms, maps, ROS, robots that learn, humanoids, safety |
 | `packs/` | A whole course in one file, for voice in a normal chat |
@@ -36,6 +37,6 @@ Next. Again. Simpler. Test me. Give me a word. Fix my prompt. Stop.
 | `quiz/` | Questions and answers for each part |
 | `now/` | Models and robots in December 2026. This gets old, so check the date |
 
-A good order: one lesson a day from `ai/`, one from `robotics/`, and three words. Do a lab each weekend.
+A good order: one lesson a day from `prompting/`, then `ai/`, one from `robotics/`, and three words. Do a lab each weekend.
 
 `SOURCES.md` says where the facts and words come from.

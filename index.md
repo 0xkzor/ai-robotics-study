@@ -2,6 +2,60 @@
 
 Find the lesson number or the topic here, then open that file. Read only that file.
 
+## Prompting course, 38 lessons. Start here
+
+### Part 1. How AI answers your message
+
+- P01. What happens after you press send → `prompting/01-how-it-answers/P01-what-happens-after-you-press-send.md`
+- P02. Why a short message gives an average answer → `prompting/01-how-it-answers/P02-why-a-short-message-gives-an-average-answer.md`
+- P03. Why AI doesn’t ask you questions → `prompting/01-how-it-answers/P03-why-ai-doesnt-ask-you-questions.md`
+- P04. Why many small messages make it worse → `prompting/01-how-it-answers/P04-why-many-small-messages-make-it-worse.md`
+- P05. Every word pulls the answer → `prompting/01-how-it-answers/P05-every-word-pulls-the-answer.md`
+- P06. Why AI agrees with you → `prompting/01-how-it-answers/P06-why-ai-agrees-with-you.md`
+- P07. What it can’t see → `prompting/01-how-it-answers/P07-what-it-cant-see.md`
+
+### Part 2. Let AI ask you first
+
+- P08. The master message: ask me first → `prompting/02-ask-first/P08-the-master-message-ask-me-first.md`
+- P09. What makes a good question → `prompting/02-ask-first/P09-what-makes-a-good-question.md`
+- P10. How to answer the questions → `prompting/02-ask-first/P10-how-to-answer-the-questions.md`
+- P11. One at a time, or all at once → `prompting/02-ask-first/P11-one-at-a-time-or-all-at-once.md`
+- P12. The brief: check before it builds → `prompting/02-ask-first/P12-the-brief-check-before-it-builds.md`
+- P13. Example: a presentation → `prompting/02-ask-first/P13-example-a-presentation.md`
+- P14. Example: an app or a website → `prompting/02-ask-first/P14-example-an-app-or-a-website.md`
+- P15. Example: a picture or a video → `prompting/02-ask-first/P15-example-a-picture-or-a-video.md`
+- P16. Example: a message or a letter → `prompting/02-ask-first/P16-example-a-message-or-a-letter.md`
+- P17. Example: a problem or a decision → `prompting/02-ask-first/P17-example-a-problem-or-a-decision.md`
+- P18. When not to use questions → `prompting/02-ask-first/P18-when-not-to-use-questions.md`
+- P19. Fix everything in one message → `prompting/02-ask-first/P19-fix-everything-in-one-message.md`
+- P20. Make it a rule for ever → `prompting/02-ask-first/P20-make-it-a-rule-for-ever.md`
+
+### Part 3. The keywords, explained
+
+- P21. Keywords that set the job → `prompting/03-keywords/P21-keywords-that-set-the-job.md`
+- P22. Keywords that shape the answer → `prompting/03-keywords/P22-keywords-that-shape-the-answer.md`
+- P23. Keywords that go deeper → `prompting/03-keywords/P23-keywords-that-go-deeper.md`
+- P24. Keywords that get honest answers → `prompting/03-keywords/P24-keywords-that-get-honest-answers.md`
+- P25. Keywords that give ideas → `prompting/03-keywords/P25-keywords-that-give-ideas.md`
+- P26. Keywords that protect your work → `prompting/03-keywords/P26-keywords-that-protect-your-work.md`
+- P27. Keywords that check the result → `prompting/03-keywords/P27-keywords-that-check-the-result.md`
+- P28. Keywords for big jobs → `prompting/03-keywords/P28-keywords-for-big-jobs.md`
+- P29. Keywords for how it sounds → `prompting/03-keywords/P29-keywords-for-how-it-sounds.md`
+- P30. Keywords for a presentation → `prompting/03-keywords/P30-keywords-for-a-presentation.md`
+- P31. Keywords for building apps with AI → `prompting/03-keywords/P31-keywords-for-building-apps-with-ai.md`
+- P32. Keywords for pictures and video → `prompting/03-keywords/P32-keywords-for-pictures-and-video.md`
+- P33. Keywords for learning with AI → `prompting/03-keywords/P33-keywords-for-learning-with-ai.md`
+- P34. Words that do nothing → `prompting/03-keywords/P34-words-that-do-nothing.md`
+
+### Part 4. Put it together
+
+- P35. The whole method in five steps → `prompting/04-together/P35-the-whole-method-in-five-steps.md`
+- P36. Fix these lazy messages → `prompting/04-together/P36-fix-these-lazy-messages.md`
+- P37. Practise the interview → `prompting/04-together/P37-practise-the-interview.md`
+- P38. Your own prompt book → `prompting/04-together/P38-your-own-prompt-book.md`
+
+- Questions to ask before making something → `prompting/question-bank.md`
+
 ## AI course, 76 lessons
 
 ### Part 1. Start here
@@ -307,6 +361,10 @@ Find the lesson number or the topic here, then open that file. Read only that fi
 - ai-06-media → `quiz/ai-06-media.md`
 - ai-07-build → `quiz/ai-07-build.md`
 - ai-08-future → `quiz/ai-08-future.md`
+- prompting-01-how-it-answers → `quiz/prompting-01-how-it-answers.md`
+- prompting-02-ask-first → `quiz/prompting-02-ask-first.md`
+- prompting-03-keywords → `quiz/prompting-03-keywords.md`
+- prompting-04-together → `quiz/prompting-04-together.md`
 - robotics-01-basics → `quiz/robotics-01-basics.md`
 - robotics-02-electricity → `quiz/robotics-02-electricity.md`
 - robotics-03-motors → `quiz/robotics-03-motors.md`
