@@ -29,6 +29,7 @@ Next. Again. Simpler. Test me. Give me a word. Fix my prompt. Stop.
 | Folder | What it has |
 |---|---|
 | `prompting/` | 42 lessons. Start here: how AI answers, the ask me first method, every keyword explained, practice. Also the question bank |
+| `map/` | One map for each course, with full links, for a Claude chat that opens the lessons from the web |
 | `ai/` | 76 lessons: what AI is, inside the model, prompting, choosing models, agents, pictures and video, building apps, safety |
 | `robotics/` | 80 lessons: electricity, motors, sensors, brains, control, arms, maps, ROS, robots that learn, humanoids, safety |
 | `packs/` | A whole course in one file, for voice in a normal chat |
